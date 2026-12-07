@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Your Name> - Curriculum Vitae
+title: Annabelle Westenholz-Smith - Curriculum Vitae
 permalink: /cv/
 ---
 ## Curriculum Vitae

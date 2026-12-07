@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Your Name> - Portfolio
+title: Annabelle Westenholz-Smith - Portfolio
 permalink: /projects/
 ---
 
