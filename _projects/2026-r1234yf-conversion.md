@@ -4,7 +4,7 @@ title: Converting a Car A/C System from R-134a to R-1234yf
 description: Thermodynamic redesign of an automobile vapor-compression air-conditioning cycle for the low-GWP refrigerant R-1234yf, at the same cooling capacity and saturation temperatures.
 technologies: [Thermodynamics, Vapor-compression refrigeration, Property tables, Python]
 image: /assets/images/r1234yf-ts-diagram.png
-imagealt: T-s diagram of the R-1234yf refrigeration cycle, with the isentropic compressor exit state 2s just inside the saturation dome
+imagealt: Hand-drawn T-s diagram of the R-1234yf refrigeration cycle showing the saturation dome, the evaporator at the bottom, the condenser at the top, the expansion valve and the compressor, with states 1, 2s, 2, 3 and 4
 ---
 
 An automobile air-conditioning system is redesigned to run on R-1234yf in place of R-134a. The new system has to deliver the same 6.50 kW of cooling at the same evaporator and condenser temperatures. The question is: **what has to change in the hardware when only the refrigerant changes?**
@@ -32,6 +32,10 @@ An automobile air-conditioning system is redesigned to run on R-1234yf in place 
 **Assumptions:** steady state; no pressure losses in the heat exchangers or lines; saturated vapor enters the compressor; saturated liquid leaves the condenser; kinetic and potential energy changes are negligible.
 
 The cycle runs 1 → 2 → 3 → 4 → 1: compressor → condenser → expansion valve → evaporator.
+
+![Cycle schematic: compressor, condenser, expansion valve and evaporator in a loop, with states 1 to 4]({{ "/assets/images/r1234yf-cycle-schematic.png" | relative_url }})
+
+*Cycle schematic. Work Ẇ<sub>c</sub> goes into the compressor, heat Q̇<sub>c</sub> leaves at the condenser and heat Q̇<sub>e</sub> is absorbed from the cabin at the evaporator.*
 
 **Property data:** R-1234yf saturation tables (ASHRAE Handbook data, course spreadsheet) and superheated-vapor tables (Chemours Opteon™ YF). The R-134a baseline values are the ones supplied with the assignment.
 
@@ -112,9 +116,9 @@ T<sub>2</sub> = 50 + 5 × (395.94 − 392.0) / (398.3 − 392.0) ≈ **53.1 °C*
 | 3 | Condenser outlet | 13.023 | 50 | Saturated liquid | 269.85 | |
 | 4 | Valve outlet | 3.731 | 5 | Wet mixture, x = 0.396 | 269.85 | |
 
-![T-s diagram of the R-1234yf cycle]({{ "/assets/images/r1234yf-ts-diagram.png" | relative_url }})
+![Hand-drawn T-s diagram of the R-1234yf cycle]({{ "/assets/images/r1234yf-ts-diagram.png" | relative_url }})
 
-*The R-1234yf cycle on T-s axes, drawn from the course property data. The isentropic path 1→2s (dotted) ends just inside the dome. The actual compression 1→2 (dashed) ends superheated. The dashed lines are not drawn to scale; they only show where each process starts and ends.*
+*Hand-drawn T-s sketch of the R-1234yf cycle (not to scale). In the real property data, 2s sits just inside the saturated-vapor line (x<sub>2s</sub> = 0.972), so close that it is drawn on the line here. The actual compressor exit 2 is superheated.*
 
 ## Part C: R-1234yf System Performance
 
